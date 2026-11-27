@@ -1,8 +1,8 @@
 # Claude UI/UX Professional Kit
 
-این پکیج برای گرفتن خروجی حرفه‌ای‌تر از Claude در طراحی وب‌سایت، Landing Page، Dashboard و Web App ساخته شده است.
+This kit is designed to help Claude produce more professional results when designing websites, landing pages, dashboards, and web apps.
 
-## 11 بخش اصلی
+## 11 Core Sections
 
 1. Project Context
 2. UI/UX Skill
@@ -16,7 +16,7 @@
 10. Anti-Pattern List
 11. Review Checklist
 
-## بخش‌های تکمیلی
+## Additional Sections
 
 - UX Rules
 - Conversion Rules
@@ -27,27 +27,27 @@
 - Prompt Templates
 - Design Handoff Checklist
 
-## نحوه استفاده
+## How to Use
 
-### برای Claude Design
-فایل‌های مرتبط با پروژه را Upload کنید و Prompt موجود در `prompts/start-design.md` را اجرا کنید.
+### For Claude Design
+Upload the files relevant to your project and run the prompt in `prompts/start-design.md`.
 
-### برای Claude Code
-کل Folder را در ریشه پروژه قرار دهید. فایل `CLAUDE.md` را با اطلاعات پروژه تکمیل کنید. Skill در مسیر زیر قرار دارد:
+### For Claude Code
+Place the entire folder in the project root. Complete `CLAUDE.md` with your project information. The skill is located at:
 
 ```text
 .claude/skills/website-uiux/SKILL.md
 ```
 
-Reviewer Agent نیز در این مسیر قرار دارد:
+The reviewer agent is located at:
 
 ```text
 .claude/agents/uiux-reviewer.md
 ```
 
-## قانون ساده
+## Simple Rules
 
-- اطلاعات مخصوص پروژه را در `context/` قرار دهید.
-- استانداردهای ثابت طراحی را در `.claude/skills/website-uiux/` قرار دهید.
-- مقادیر UI و Component Rules را در `design-system/` نگهداری کنید.
-- Feedbackها و تصمیم‌های تأییدشده را در `context/decisions.md` ثبت کنید.
+- Place project-specific information in `context/`.
+- Place reusable design standards in `.claude/skills/website-uiux/`.
+- Maintain UI values and component rules in `design-system/`.
+- Record feedback and approved decisions in `context/decisions.md`.

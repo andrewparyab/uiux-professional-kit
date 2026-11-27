@@ -1,56 +1,56 @@
 # AI Design Master System
 ## Complete Framework for Professional UI/UX Design with Claude
 
-این فایل توضیح می‌دهد برای گرفتن خروجی حرفه‌ای از Claude چه اطلاعاتی باید آماده شوند.
+This document explains what information should be prepared to obtain professional results from Claude.
 
 ---
 
-# بخش اول: 11 مورد اصلی
+# Part One: 11 Core Sections
 
 ## 1. Project Context
 
-Context یعنی اطلاعات اختصاصی همان پروژه؛ نه قوانین عمومی طراحی.
+Context is information specific to a project, not general design rules.
 
-### شامل چه چیزهایی باشد؟
+### What Should It Include?
 
-- معرفی کسب‌وکار
-- محصول یا خدمت
-- مخاطب هدف
-- مشکلات کاربر
-- هدف تجاری
-- هدف Conversion
-- صفحات موردنیاز
-- لحن و شخصیت برند
-- رقبا
-- محدودیت فنی
-- تصمیم‌های تأییدشده
-- مواردی که هنوز نامشخص‌اند
+- Business overview
+- Product or service
+- Target audience
+- User pain points
+- Business objective
+- Conversion goal
+- Required pages
+- Brand voice and personality
+- Competitors
+- Technical constraints
+- Approved decisions
+- Unresolved questions
 
-### سؤال‌های کلیدی
+### Key Questions
 
-- برای چه کسی طراحی می‌کنیم؟
-- کاربر چه مشکلی دارد؟
-- مهم‌ترین هدف صفحه چیست؟
-- کاربر بعد از دیدن صفحه باید چه کاری انجام دهد؟
+- Who are we designing for?
+- What problem does the user have?
+- What is the primary goal of the page?
+- What should the user do after viewing the page?
 
 ---
 
 ## 2. Skill
 
-Skill یعنی دستورالعمل قابل استفاده مجدد برای انجام یک کار.
+A skill is a reusable set of instructions for performing a task.
 
-Context برای هر پروژه تغییر می‌کند؛ اما Skill در پروژه‌های مختلف قابل استفاده است.
+Context changes from project to project, whereas a skill can be reused across multiple projects.
 
-مثال:
+Examples:
 
-- نحوه طراحی Landing Page
-- چک‌لیست UI/UX
-- اصول Responsive
-- قواعد Accessibility
-- روش بررسی خروجی
-- جلوگیری از ظاهر Generic و Template-like
+- How to design a landing page
+- UI/UX checklist
+- Responsive design principles
+- Accessibility rules
+- How to review design output
+- Avoiding generic, template-like designs
 
-Skill این پکیج در مسیر زیر قرار دارد:
+The skill included in this kit is located at:
 
 ```text
 .claude/skills/website-uiux/SKILL.md
@@ -60,25 +60,25 @@ Skill این پکیج در مسیر زیر قرار دارد:
 
 ## 3. Project Brief
 
-Brief نسخه خلاصه و اجرایی Context است.
+A brief is a concise, actionable version of the project context.
 
-### حداقل اطلاعات
+### Minimum Required Information
 
-- کسب‌وکار چیست؟
-- مخاطب کیست؟
-- مشکل مخاطب چیست؟
-- هدف اصلی سایت چیست؟
-- CTA اصلی چیست؟
-- چه صفحه‌هایی نیاز است؟
-- چه محدودیت‌هایی وجود دارد؟
+- What is the business?
+- Who is the target audience?
+- What problem does the audience face?
+- What is the primary goal of the website?
+- What is the primary CTA?
+- Which pages are required?
+- What constraints apply?
 
 ---
 
 ## 4. Content Map
 
-Content Map مشخص می‌کند هر صفحه چه Sectionهایی دارد و ترتیب آن‌ها چیست.
+A content map defines the sections of each page and their order.
 
-### برای هر Section مشخص کنید
+### Define the Following for Each Section
 
 - Goal
 - Main message
@@ -88,7 +88,7 @@ Content Map مشخص می‌کند هر صفحه چه Sectionهایی دارد �
 - Trust signal
 - Mobile behavior
 
-### مثال Homepage
+### Homepage Example
 
 1. Header
 2. Hero
@@ -107,9 +107,9 @@ Content Map مشخص می‌کند هر صفحه چه Sectionهایی دارد �
 
 ## 5. Design System
 
-Design System مجموعه استانداردهای طراحی است.
+A design system is a collection of design standards.
 
-### شامل
+### Includes
 
 - Design Tokens
 - Components
@@ -120,22 +120,22 @@ Design System مجموعه استانداردهای طراحی است.
 - Content Rules
 - Usage Guidelines
 
-### Design Tokens بخشی از Design System هستند، نه کل آن.
+### Design tokens are part of the design system, not the entire system.
 
 ---
 
 ## 6. Reference Pack
 
-Reference فقط Screenshot یا لینک نیست.
+A reference is more than just a screenshot or a link.
 
-برای هر Reference مشخص کنید:
+For each reference, specify:
 
-- چه چیزی را می‌پسندید؟
-- چه چیزی را نمی‌پسندید؟
-- کدام اصل باید استخراج شود؟
-- چه چیزی نباید کپی شود؟
+- What do you like?
+- What do you dislike?
+- Which principle should be extracted?
+- What should not be copied?
 
-### مثال
+### Example
 
 ```text
 Use:
@@ -153,27 +153,27 @@ Do not copy:
 
 ## 7. Responsive Rules
 
-فقط گفتن «Responsive باشد» کافی نیست.
+Simply saying "make it responsive" is not enough.
 
-### تعریف کنید
+### Define
 
-- رفتار Layout در Mobile
-- رفتار Navigation
-- ترتیب Sectionها
-- Stack شدن Cardها
-- اندازه Touch Target
+- Layout behavior on mobile devices
+- Navigation behavior
+- Section order
+- Card stacking behavior
+- Touch target sizes
 - Typography scaling
-- Breakpointها
-- Max-widthها
-- موارد ممنوع مانند Horizontal Scroll
+- Breakpoints
+- Maximum widths
+- Prohibited behaviors, such as horizontal scrolling
 
 ---
 
 ## 8. Component States
 
-برای هر عنصر Interactive حالت‌ها را مشخص کنید.
+Define the states for every interactive element.
 
-### حالت‌های اصلی
+### Core States
 
 - Default
 - Hover
@@ -189,7 +189,7 @@ Do not copy:
 
 ## 9. Accessibility Rules
 
-### حداقل استانداردها
+### Minimum Standards
 
 - Semantic HTML
 - Visible focus states
@@ -199,32 +199,32 @@ Do not copy:
 - Touch targets
 - Reduced-motion support
 - Screen-reader-friendly content
-- عدم انتقال معنی فقط با رنگ
+- Do not convey meaning through color alone
 
 ---
 
 ## 10. Anti-Pattern List
 
-این فایل مشخص می‌کند Claude چه کارهایی نباید انجام دهد.
+This file defines what Claude should avoid.
 
-### مثال
+### Examples
 
-- استفاده بیش‌ازحد از Card
-- Gradientهای تصادفی
-- Glassmorphism بدون دلیل
-- Hero بسیار بزرگ و خالی
-- CTAهای متعدد و هم‌ارزش
-- آیکن‌های تزئینی بی‌هدف
-- ظاهر Generic SaaS
-- کپی مستقیم از Reference
+- Excessive use of cards
+- Random gradients
+- Unnecessary glassmorphism
+- Oversized, empty hero sections
+- Multiple CTAs with equal prominence
+- Decorative icons without a purpose
+- Generic SaaS aesthetics
+- Directly copying references
 
 ---
 
 ## 11. Review Checklist
 
-قبل از تحویل، خروجی باید بررسی شود.
+Review the output before delivery.
 
-### حوزه‌ها
+### Review Areas
 
 - Business
 - UX
@@ -238,53 +238,53 @@ Do not copy:
 
 ---
 
-# بخش دوم: موارد تکمیلی مهم
+# Part Two: Important Additional Sections
 
 ## 12. UX Rules
 
-هر صفحه باید سریع به این سؤال‌ها جواب دهد:
+Every page should quickly answer these questions:
 
-1. من کجا هستم؟
-2. این محصول یا خدمت چیست؟
-3. چرا باید برای من مهم باشد؟
-4. قدم بعدی چیست؟
+1. Where am I?
+2. What is this product or service?
+3. Why should I care?
+4. What is the next step?
 
 ---
 
 ## 13. Conversion Rules
 
-برای صفحات Marketing:
+For marketing pages:
 
-- Value Proposition واضح
-- یک CTA اصلی
+- Clear value proposition
+- One primary CTA
 - Trust Signal
 - Social Proof
-- پاسخ به Objectionها
+- Address objections
 - Risk Reduction
-- CTA در نقاط تصمیم‌گیری
+- CTAs at decision points
 
 ---
 
 ## 14. Content Rules
 
-Copy باید:
+Copy should be:
 
-- واضح
-- مشخص
-- انسانی
-- قابل اسکن
-- نتیجه‌محور
-- متناسب با مخاطب
+- Clear
+- Specific
+- Human
+- Easy to scan
+- Outcome-oriented
+- Appropriate for the target audience
 
-باشد.
 
-از Buzzword، Claim مبهم و متن Placeholder در نسخه نهایی اجتناب شود.
+
+Avoid buzzwords, vague claims, and placeholder text in the final version.
 
 ---
 
 ## 15. Edge Cases
 
-طراحی باید این موارد را پوشش دهد:
+The design should cover the following:
 
 - Empty state
 - Error state
@@ -301,25 +301,25 @@ Copy باید:
 
 ## 16. Decision Log
 
-تمام Feedbackها و تصمیم‌های تأییدشده را ثبت کنید تا در Revisionهای بعدی فراموش نشوند.
+Record all feedback and approved decisions so they are not forgotten in subsequent revisions.
 
 ---
 
 ## 17. Reviewer Agent
 
-یک Agent جدا برای نقد طراحی داشته باشید.
+Use a separate agent to critique the design.
 
-این Agent باید مانند Senior UX Designer، UI Designer، CRO Specialist، Accessibility Reviewer و Frontend Reviewer خروجی را بررسی کند.
+This agent should review the output from the perspectives of a senior UX designer, UI designer, CRO specialist, accessibility reviewer, and frontend reviewer.
 
 ---
 
 ## 18. Prompt Templates
 
-برای شروع طراحی، Review و Revision از Promptهای استاندارد استفاده کنید تا کیفیت Workflow ثابت بماند.
+Use standardized prompts for starting a design, reviewing it, and revising it to maintain consistent workflow quality.
 
 ---
 
-# ساختار فایل پیشنهادی
+# Recommended File Structure
 
 ```text
 claude-uiux-professional-kit/
